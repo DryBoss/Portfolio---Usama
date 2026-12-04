@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
-import { email, linkedin, contactLinks, facts, sections } from '../data.js'
+import { cv, email, facts, linkedin, phone, profiles, sections } from '../data.js'
+import { asset } from '../site.js'
 import { Icon } from './Icon.jsx'
 import { Rich } from './Section.jsx'
 
@@ -21,7 +22,7 @@ export default function Contact() {
   return (
     <section id="contact" className="contact">
       <div className="wrap">
-        <p className="kicker"><span>§5</span>{s.kicker}</p>
+        <p className="kicker">{s.kicker}</p>
         <h2 data-reveal><Rich text={s.title} /></h2>
         {email
           ? <a className="big" href={`mailto:${email}`}>{email}<Icon name="arrow" /></a>
@@ -36,8 +37,12 @@ export default function Contact() {
               <span>{state === 'idle' ? 'Copy email' : state === 'copied' ? 'Copied' : email}</span>
             </button>
           )}
-          {contactLinks.filter((l) => l.href).map((l) => (
-            <a className="chip" key={l.label} href={l.href}><Icon name={l.icon} />{l.label}</a>
+          {cv && <a className="chip" href={asset(cv)} download><Icon name="file" />CV (PDF)</a>}
+          {phone?.href && <a className="chip" href={phone.href}><Icon name="phone" />{phone.label}</a>}
+        </div>
+        <div className="links profiles">
+          {profiles.filter((l) => l.href).map((l) => (
+            <a className="chip" key={l.label} href={l.href} target="_blank" rel="noopener"><Icon name={l.icon} />{l.label}</a>
           ))}
         </div>
       </div>

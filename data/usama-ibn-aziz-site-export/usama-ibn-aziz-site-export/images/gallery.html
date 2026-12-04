@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image gallery: Usama Ibn Aziz site export</title>
+<style>
+  :root { --ink: #1d232b; --muted: #5d6773; --line: #dfe3e8; --bg: #f6f7f9; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         color: var(--ink); background: var(--bg); }
+  header { padding: 32px 40px 8px; max-width: 1240px; margin: 0 auto; }
+  h1 { font-size: 24px; margin: 0 0 6px; }
+  header p { margin: 0 0 6px; color: var(--muted); max-width: 760px; }
+  main { padding: 8px 40px 48px; max-width: 1240px; margin: 0 auto; }
+  h2 { font-size: 17px; margin: 32px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+  figure { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 10px;
+           overflow: hidden; display: flex; flex-direction: column; }
+  .frame { aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center;
+           background-color: #e9ecf0;
+           background-image: linear-gradient(45deg, #dde1e6 25%, transparent 25%),
+             linear-gradient(-45deg, #dde1e6 25%, transparent 25%),
+             linear-gradient(45deg, transparent 75%, #dde1e6 75%),
+             linear-gradient(-45deg, transparent 75%, #dde1e6 75%);
+           background-size: 16px 16px; background-position: 0 0, 0 8px, 8px -8px, -8px 0; }
+  .frame img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  figcaption { padding: 10px 12px 12px; font-size: 13px; color: var(--muted); }
+  figcaption b { display: block; color: var(--ink); font-size: 14px; margin-bottom: 2px;
+                 word-break: break-all; }
+  figcaption a { color: #1f5fbf; }
+  .tag { display: inline-block; font-size: 12px; padding: 1px 7px; border-radius: 99px;
+         background: #eef1f5; margin-right: 4px; }
+  .missing { color: #b3261e; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Image gallery</h1>
+  <p>31 images from https://sites.google.com/view/usamaibnaziz, grouped by page and section; 30 saved locally.</p>
+  <p>Images not downloaded yet are shown from their Google address, which needs an internet connection. Run <code>python tools/download_assets.py</code> to save them all locally; this page is rebuilt when it finishes.</p>
+</header>
+<main>
+<h2>about · Hero banner</h2>
+<div class="grid">
+<figure><div class="frame"><img src="about/about-banner.png" alt="about-banner" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>about-banner</b><span class="tag">banner</span><span class="tag">position 1</span><br>alt text on site: none<br><a href="about/about-banner.png">images/about/about-banner.png</a></figcaption></figure>
+</div>
+<h2>about · Profile icon row</h2>
+<div class="grid">
+<figure><div class="frame"><img src="icons/icon-google-scholar.png" alt="icon-google-scholar" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>icon-google-scholar</b><span class="tag">icon</span><span class="tag">position 2</span><br>alt text on site: Link<br><a href="icons/icon-google-scholar.png">images/icons/icon-google-scholar.png</a></figcaption></figure>
+<figure><div class="frame"><img src="icons/icon-researchgate.png" alt="icon-researchgate" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>icon-researchgate</b><span class="tag">icon</span><span class="tag">position 3</span><br>alt text on site: Link<br><a href="icons/icon-researchgate.png">images/icons/icon-researchgate.png</a></figcaption></figure>
+<figure><div class="frame"><img src="icons/icon-orcid.png" alt="icon-orcid" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>icon-orcid</b><span class="tag">icon</span><span class="tag">position 4</span><br>alt text on site: Link<br><a href="icons/icon-orcid.png">images/icons/icon-orcid.png</a></figcaption></figure>
+<figure><div class="frame"><img src="icons/icon-scopus.png" alt="icon-scopus" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>icon-scopus</b><span class="tag">icon</span><span class="tag">position 5</span><br>alt text on site: Link<br><a href="icons/icon-scopus.png">images/icons/icon-scopus.png</a></figcaption></figure>
+<figure><div class="frame"><img src="icons/icon-web-of-science.jpg" alt="icon-web-of-science" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>icon-web-of-science</b><span class="tag">icon</span><span class="tag">position 6</span><br>alt text on site: Link<br><a href="icons/icon-web-of-science.jpg">images/icons/icon-web-of-science.jpg</a></figcaption></figure>
+</div>
+<h2>all pages · Contact block</h2>
+<div class="grid">
+<figure><div class="frame"><img src="icons/icon-linkedin.png" alt="icon-linkedin" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>icon-linkedin</b><span class="tag">icon</span><span class="tag">position 1</span><br>alt text on site: LinkedIn<br><a href="icons/icon-linkedin.png">images/icons/icon-linkedin.png</a></figcaption></figure>
+</div>
+<h2>resume · Download Resume (file embed)</h2>
+<div class="grid">
+<figure><div class="frame"><img src="ui/google-drive-ui-icon.png" alt="google-drive-ui-icon" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>google-drive-ui-icon</b><span class="tag">Google UI</span><span class="tag">position 1</span><br>alt text on site: none<br><a href="ui/google-drive-ui-icon.png">images/ui/google-drive-ui-icon.png</a></figcaption></figure>
+</div>
+<h2>research-projects · Reaserch 1</h2>
+<div class="grid">
+<figure><div class="frame"><img src="research/research-1-image-1.jpg" alt="research-1-image-1" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-1-image-1</b><span class="tag">lead image</span><span class="tag">position 1</span><br>alt text on site: none<br><a href="research/research-1-image-1.jpg">images/research/research-1-image-1.jpg</a></figcaption></figure>
+<figure><div class="frame"><img src="research/research-1-image-2.jpg" alt="research-1-image-2" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-1-image-2</b><span class="tag">figure</span><span class="tag">position 2</span><br>alt text on site: none<br><a href="research/research-1-image-2.jpg">images/research/research-1-image-2.jpg</a></figcaption></figure>
+<figure><div class="frame"><img src="research/research-1-image-3.jpg" alt="research-1-image-3" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-1-image-3</b><span class="tag">figure</span><span class="tag">position 3</span><br>alt text on site: none<br><a href="research/research-1-image-3.jpg">images/research/research-1-image-3.jpg</a></figcaption></figure>
+<figure><div class="frame"><img src="research/research-1-image-4.jpg" alt="research-1-image-4" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-1-image-4</b><span class="tag">figure</span><span class="tag">position 4</span><br>alt text on site: none<br><a href="research/research-1-image-4.jpg">images/research/research-1-image-4.jpg</a></figcaption></figure>
+<figure><div class="frame"><img src="research/research-1-image-5.jpg" alt="research-1-image-5" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-1-image-5</b><span class="tag">figure</span><span class="tag">position 5</span><br>alt text on site: none<br><a href="research/research-1-image-5.jpg">images/research/research-1-image-5.jpg</a></figcaption></figure>
+</div>
+<h2>research-projects · Reaserch 2</h2>
+<div class="grid">
+<figure><div class="frame"><img src="research/research-2-image-1.jpg" alt="research-2-image-1" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-2-image-1</b><span class="tag">lead image</span><span class="tag">position 1</span><br>alt text on site: none<br><a href="research/research-2-image-1.jpg">images/research/research-2-image-1.jpg</a></figcaption></figure>
+<figure><div class="frame"><img src="research/research-2-image-2.jpg" alt="research-2-image-2" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-2-image-2</b><span class="tag">figure</span><span class="tag">position 2</span><br>alt text on site: none<br><a href="research/research-2-image-2.jpg">images/research/research-2-image-2.jpg</a></figcaption></figure>
+<figure><div class="frame"><img src="research/research-2-image-3.jpg" alt="research-2-image-3" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-2-image-3</b><span class="tag">figure</span><span class="tag">position 3</span><br>alt text on site: none<br><a href="research/research-2-image-3.jpg">images/research/research-2-image-3.jpg</a></figcaption></figure>
+<figure><div class="frame"><img src="research/research-2-image-4.jpg" alt="research-2-image-4" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-2-image-4</b><span class="tag">figure</span><span class="tag">position 4</span><br>alt text on site: none<br><a href="research/research-2-image-4.jpg">images/research/research-2-image-4.jpg</a></figcaption></figure>
+</div>
+<h2>research-projects · Reaserch 3</h2>
+<div class="grid">
+<figure><div class="frame"><img src="research/research-3-image-1.jpg" alt="research-3-image-1" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-3-image-1</b><span class="tag">lead image</span><span class="tag">position 1</span><br>alt text on site: none<br><a href="research/research-3-image-1.jpg">images/research/research-3-image-1.jpg</a></figcaption></figure>
+<figure><div class="frame"><img src="research/research-3-image-2.jpg" alt="research-3-image-2" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-3-image-2</b><span class="tag">figure</span><span class="tag">position 2</span><br>alt text on site: none<br><a href="research/research-3-image-2.jpg">images/research/research-3-image-2.jpg</a></figcaption></figure>
+<figure><div class="frame"><img src="research/research-3-image-3.jpg" alt="research-3-image-3" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-3-image-3</b><span class="tag">figure</span><span class="tag">position 3</span><br>alt text on site: none<br><a href="research/research-3-image-3.jpg">images/research/research-3-image-3.jpg</a></figcaption></figure>
+<figure><div class="frame"><img src="research/research-3-image-4.jpg" alt="research-3-image-4" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-3-image-4</b><span class="tag">figure</span><span class="tag">position 4</span><br>alt text on site: none<br><a href="research/research-3-image-4.jpg">images/research/research-3-image-4.jpg</a></figcaption></figure>
+<figure><div class="frame"><img src="research/research-3-image-5.jpg" alt="research-3-image-5" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-3-image-5</b><span class="tag">figure</span><span class="tag">position 5</span><br>alt text on site: none<br><a href="research/research-3-image-5.jpg">images/research/research-3-image-5.jpg</a></figcaption></figure>
+</div>
+<h2>research-projects · Reaserch 4</h2>
+<div class="grid">
+<figure><div class="frame"><img src="research/research-4-image-1.jpg" alt="research-4-image-1" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-4-image-1</b><span class="tag">lead image</span><span class="tag">position 1</span><br>alt text on site: none<br><a href="research/research-4-image-1.jpg">images/research/research-4-image-1.jpg</a></figcaption></figure>
+<figure><div class="frame"><img src="research/research-4-image-2.jpg" alt="research-4-image-2" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-4-image-2</b><span class="tag">figure</span><span class="tag">position 2</span><br>alt text on site: none<br><a href="research/research-4-image-2.jpg">images/research/research-4-image-2.jpg</a></figcaption></figure>
+<figure><div class="frame"><img src="research/research-4-image-3.jpg" alt="research-4-image-3" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-4-image-3</b><span class="tag">figure</span><span class="tag">position 3</span><br>alt text on site: none<br><a href="research/research-4-image-3.jpg">images/research/research-4-image-3.jpg</a></figcaption></figure>
+<figure><div class="frame"><img src="research/research-4-image-4.jpg" alt="research-4-image-4" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-4-image-4</b><span class="tag">figure</span><span class="tag">position 4</span><br>alt text on site: none<br><a href="research/research-4-image-4.jpg">images/research/research-4-image-4.jpg</a></figcaption></figure>
+</div>
+<h2>research-projects · Reaserch 5</h2>
+<div class="grid">
+<figure><div class="frame"><img src="research/research-5-image-1.jpg" alt="research-5-image-1" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-5-image-1</b><span class="tag">lead image</span><span class="tag">position 1</span><br>alt text on site: none<br><a href="research/research-5-image-1.jpg">images/research/research-5-image-1.jpg</a></figcaption></figure>
+</div>
+<h2>about · found on the live page, not in the original list</h2>
+<div class="grid">
+<figure><div class="frame"><img src="extra/about-extra-1.jpg" alt="about-extra-1" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>about-extra-1</b><span class="tag">unlisted</span><span class="tag">position 1</span><br>alt text on site: none<br><a href="extra/about-extra-1.jpg">images/extra/about-extra-1.jpg</a></figcaption></figure>
+<figure><div class="frame"><img src="extra/about-extra-2.jpg" alt="about-extra-2" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>about-extra-2</b><span class="tag">unlisted</span><span class="tag">position 2</span><br>alt text on site: none<br><a href="extra/about-extra-2.jpg">images/extra/about-extra-2.jpg</a></figcaption></figure>
+</div>
+<h2>resume · found on the live page, not in the original list</h2>
+<div class="grid">
+<figure><div class="frame"><img src="https://sites.google.com/sitesv-images-rt/APXyLQf8nK_NHSCOY5mPshU3OGJ2MH_T6z8mLw813x7Ct-wu7en7Tr7NcepY2p1EUQgmeEiI9FiqQt7JbFXgwNnfYslQEc0oLnbSXi8z5jAEaZouxA9tei5HdPCvfWoadY-hHKjHXHrxICQtnVEajiVAufHWXMgL_-XdoVbN7a0G1_dcb7oMth1MLFbKWuM3=w16383" alt="resume-extra-1" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>resume-extra-1</b><span class="tag">unlisted</span><span class="tag">position 1</span><br>alt text on site: none<br><span class="missing">not downloaded yet</span> · <a href="https://sites.google.com/sitesv-images-rt/APXyLQf8nK_NHSCOY5mPshU3OGJ2MH_T6z8mLw813x7Ct-wu7en7Tr7NcepY2p1EUQgmeEiI9FiqQt7JbFXgwNnfYslQEc0oLnbSXi8z5jAEaZouxA9tei5HdPCvfWoadY-hHKjHXHrxICQtnVEajiVAufHWXMgL_-XdoVbN7a0G1_dcb7oMth1MLFbKWuM3=w16383">source</a></figcaption></figure>
+</div>
+<h2>research-projects · found on the live page, not in the original list</h2>
+<div class="grid">
+<figure><div class="frame"><img src="extra/research-projects-extra-1.jpg" alt="research-projects-extra-1" loading="lazy" referrerpolicy="no-referrer"></div><figcaption><b>research-projects-extra-1</b><span class="tag">unlisted</span><span class="tag">position 1</span><br>alt text on site: none<br><a href="extra/research-projects-extra-1.jpg">images/extra/research-projects-extra-1.jpg</a></figcaption></figure>
+</div>
+</main>
+</body>
+</html>

@@ -2,6 +2,8 @@ import { useRef } from 'react'
 import useHeroSim from '../hooks/useHeroSim.js'
 import { hero, name } from '../data.js'
 import { Icon } from './Icon.jsx'
+import { Rich } from './Section.jsx'
+import { href } from '../site.js'
 
 // The title page: the name is a heat source, and the flow above it is a live simulation (Fig. 1).
 export default function Hero() {
@@ -29,12 +31,12 @@ export default function Hero() {
         </div>
         <div className="cta">
           <a className="btn p" href="#contact"><Icon name="mail" />Get in touch</a>
-          <a className="btn s" href="#papers">Read my papers<Icon name="down" /></a>
+          <a className="btn s" href={href('publications')}>Read my papers<Icon name="arrow" /></a>
         </div>
       </div>
       <p className="wrap hero-cap">
         <b>Fig. 1</b>
-        <span>{hero.caption} {touch ? hero.hint.touch : hero.hint.mouse}</span>
+        <span><Rich text={hero.caption} /> {touch ? hero.hint.touch : hero.hint.mouse}</span>
       </p>
     </header>
   )

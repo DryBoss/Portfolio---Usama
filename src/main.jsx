@@ -1,10 +1,13 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import App from './App.jsx'
+import Layout from './components/Layout.jsx'
 import './styles.css'
 
-createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    <App />
-  </StrictMode>
-)
+// Each page's entry (src/pages/*.jsx) calls this with its own content.
+export default function mount(content, { top } = {}) {
+  createRoot(document.getElementById('root')).render(
+    <StrictMode>
+      <Layout top={top}>{content}</Layout>
+    </StrictMode>
+  )
+}

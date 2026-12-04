@@ -1,0 +1,1224 @@
+{
+  "export": {
+    "source_site": "https://sites.google.com/view/usamaibnaziz",
+    "platform": "Google Sites",
+    "exported_on": "2026-12-04",
+    "pages": [
+      "about",
+      "resume",
+      "research-projects"
+    ],
+    "text_policy": "Names, titles, dates, numbers, DOIs, lists, labels, headings and links are as they appear on the site. Longer text (fields named intro, about, summary, resume_summary, resume_about, highlights, focus) is a close rewrite, usable as draft copy. Run tools/download_assets.py to save the original wording of every page in original-pages/.",
+    "assets_note": "Images and the CV are listed with their source URLs. tools/download_assets.py downloads them and fills in each 'file' field.",
+    "assets_downloaded_on": "2026-12-04"
+  },
+  "navigation": [
+    {
+      "label": "About",
+      "slug": "about",
+      "url": "https://sites.google.com/view/usamaibnaziz/about"
+    },
+    {
+      "label": "Resume",
+      "slug": "resume",
+      "url": "https://sites.google.com/view/usamaibnaziz/resume"
+    },
+    {
+      "label": "Research & Projects",
+      "slug": "research-projects",
+      "url": "https://sites.google.com/view/usamaibnaziz/research-projects"
+    }
+  ],
+  "pages": [
+    {
+      "slug": "about",
+      "url": "https://sites.google.com/view/usamaibnaziz/about",
+      "title": "Usama Ibn Aziz",
+      "og_title": "Usama Ibn Aziz",
+      "og_description": "Long description beginning 'Prospective PhD Applicant (Fall 2027) with research interests in…' (the intro text).",
+      "og_image": "icon-google-scholar",
+      "layout": [
+        {
+          "block": "hero image",
+          "image": "about-banner"
+        },
+        {
+          "block": "intro",
+          "data": "profile.intro (the paragraph opens with the headline 'Prospective PhD Applicant (Fall 2027)')"
+        },
+        {
+          "block": "profile icon row",
+          "data": "academic_profiles (Google Scholar, ResearchGate, ORCID, Scopus, Web of Science)"
+        },
+        {
+          "block": "heading",
+          "text": "Nice to Meet You"
+        },
+        {
+          "block": "two paragraphs",
+          "data": "profile.about"
+        },
+        {
+          "block": "contact",
+          "data": "contact"
+        }
+      ]
+    },
+    {
+      "slug": "resume",
+      "url": "https://sites.google.com/view/usamaibnaziz/resume",
+      "title": "Usama Ibn Aziz - Resume",
+      "og_title": "Usama Ibn Aziz - Resume",
+      "og_description": "Resume",
+      "og_image": null,
+      "layout": [
+        {
+          "block": "header",
+          "data": "profile.name, profile.headline, profile.keywords, profile.resume_summary"
+        },
+        {
+          "block": "section",
+          "heading": "About",
+          "data": "profile.resume_about"
+        },
+        {
+          "block": "section",
+          "heading": "Education",
+          "data": "education + research_interests"
+        },
+        {
+          "block": "section",
+          "heading": "Research Experience",
+          "data": "experience"
+        },
+        {
+          "block": "section",
+          "heading": "Publications",
+          "data": "publications where listed_on includes 'resume' (4 of 5)"
+        },
+        {
+          "block": "section",
+          "heading": "Current Projects",
+          "data": "current_projects_resume"
+        },
+        {
+          "block": "section",
+          "heading": "Skills",
+          "data": "skills"
+        },
+        {
+          "block": "section",
+          "heading": "Honors & Awards",
+          "data": "honors_awards"
+        },
+        {
+          "block": "section",
+          "heading": "Download Resume",
+          "data": "files (cv), embedded from Google Drive"
+        },
+        {
+          "block": "contact",
+          "data": "contact"
+        }
+      ]
+    },
+    {
+      "slug": "research-projects",
+      "url": "https://sites.google.com/view/usamaibnaziz/research-projects",
+      "title": "Usama Ibn Aziz - Research & Projects",
+      "og_title": "Usama Ibn Aziz - Research & Projects",
+      "og_description": "Research & Projects",
+      "og_image": "research-1-image-1",
+      "layout": [
+        {
+          "block": "heading",
+          "text": "Research & Projects"
+        },
+        {
+          "block": "research block",
+          "heading_on_site": "Reaserch 1",
+          "data": "publications[amse-2026-plastic-porous-media]"
+        },
+        {
+          "block": "research block",
+          "heading_on_site": "Reaserch 2",
+          "data": "publications[jest-2026-mhd-hybrid-nanofluid]"
+        },
+        {
+          "block": "research block",
+          "heading_on_site": "Reaserch 3",
+          "data": "publications[rineng-2025-hump-cavity]"
+        },
+        {
+          "block": "research block",
+          "heading_on_site": "Reaserch 4",
+          "data": "publications[icmere-2025-shell-and-tube-nanofluids]"
+        },
+        {
+          "block": "research block",
+          "heading_on_site": "Reaserch 5",
+          "data": "publications[nept-2024-markov-precipitation]"
+        },
+        {
+          "block": "heading",
+          "text": "Ongoing Projects"
+        },
+        {
+          "block": "subheading",
+          "text": "Manuscripts under Review",
+          "data": "manuscripts_under_review"
+        },
+        {
+          "block": "subheading",
+          "text": "Ongoing Projects",
+          "data": "ongoing_projects"
+        },
+        {
+          "block": "contact",
+          "data": "contact"
+        }
+      ],
+      "research_block_fields": {
+        "journal_papers": [
+          "Journal:",
+          "Quartile:",
+          "Impact Factor:",
+          "Status:",
+          "DOI:",
+          "Tools",
+          "Core methods",
+          "Grid and validation",
+          "Key result"
+        ],
+        "conference_paper": [
+          "Conference:",
+          "Proceedings:",
+          "Volume:",
+          "Publisher:",
+          "Status:",
+          "DOI:",
+          "Tools",
+          "Core methods",
+          "Grid and validation",
+          "Key result"
+        ],
+        "reaserch_5": [
+          "Journal:",
+          "Quartile:",
+          "Publisher:",
+          "Impact Factor:",
+          "Status:",
+          "DOI:"
+        ],
+        "note": "DOI links show the full https://doi.org/ URL as their text. No research block shows author names."
+      }
+    }
+  ],
+  "profile": {
+    "name": "Usama Ibn Aziz",
+    "headline": "Prospective PhD Applicant (Fall 2027)",
+    "keywords": [
+      "Computational Fluid Dynamics (CFD)",
+      "Heat Transfer",
+      "Porous Media",
+      "Machine Learning",
+      "Digital Twin Systems"
+    ],
+    "intro": "Prospective PhD applicant (Fall 2027) working on computational fluid dynamics, heat transfer enhancement, porous media flow, nanofluids and machine learning for thermal systems, with peer-reviewed publications in numerical modelling, energy systems and digital twin technology.",
+    "about_heading": "Nice to Meet You",
+    "about": [
+      "Hello, I'm Usama Ibn Aziz. I'm finishing a B.Sc. in Mathematics at the University of Chittagong and applying for PhD programmes that start in Fall 2027. My interests are computational fluid dynamics, heat transfer enhancement, porous media flow, nanofluids, magnetohydrodynamics (MHD) and machine learning for thermal systems. Much of my work is collaborative, combining numerical simulation, finite element modelling and digital twin technology to make thermal systems more energy efficient.",
+      "So far my research has covered CFD of filtration through porous media, mixed convection heat transfer, a digital twin for detecting methane leaks, and process modelling for sustainable food preservation. I've published in international peer-reviewed journals, and more work is in progress or under review. Long term, I want to do research that links mathematical modelling, AI and engineering, with applications in energy, the environment and industry."
+    ],
+    "resume_summary": "I use numerical simulation and data-driven methods to model thermal-fluid systems, flow in porous media and energy-efficient engineering designs.",
+    "resume_about": "I'm an undergraduate researcher in mathematics at the University of Chittagong. My work spans CFD, heat transfer enhancement, porous media flow, nanofluids, MHD, machine learning and digital twin modelling, with the aim of better-performing thermal systems for energy, environmental and industrial use. I've worked with researchers at the University of Chittagong, CUET and institutions abroad on mixed convection, porous media filtration, methane leak detection and sustainable food processing, which has led to peer-reviewed journal papers and several manuscripts now under review. For a PhD starting in Fall 2027, I want to bring applied mathematics, computational modelling and AI together on thermal and energy systems.",
+    "research_interests": [
+      "Computational Fluid Dynamics",
+      "Heat Transfer Enhancement",
+      "Porous Media Flow",
+      "Nanofluids",
+      "Magnetohydrodynamics (MHD)",
+      "Machine Learning for Thermal Systems",
+      "Digital Twin Modelling",
+      "Markov Chain Modelling"
+    ],
+    "research_interests_about_page": [
+      "Computational Fluid Dynamics (CFD)",
+      "Heat transfer enhancement",
+      "Porous media flow",
+      "Nanofluids",
+      "Machine learning for thermal systems"
+    ]
+  },
+  "contact": {
+    "email_shown": "usamaibnaziz@email.com",
+    "email_link_on_site": "mailto:email@email.com",
+    "email_note": "The link behind the address is a placeholder (email@email.com). Confirm the real address before publishing.",
+    "phone": "+8801868401778",
+    "linkedin": "https://www.linkedin.com/in/usama-ibn-aziz-66b546278/",
+    "shown_on": [
+      "about",
+      "resume",
+      "research-projects"
+    ]
+  },
+  "academic_profiles": [
+    {
+      "name": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=WOJUB00AAAAJ&hl=en",
+      "profile_id": "WOJUB00AAAAJ",
+      "icon": "icon-google-scholar"
+    },
+    {
+      "name": "ResearchGate",
+      "url": "https://www.researchgate.net/profile/Usama-Ibn-Aziz",
+      "url_on_site": "https://www.researchgate.net/profile/Usama-Ibn-Aziz?ev=hdr_xprf",
+      "icon": "icon-researchgate"
+    },
+    {
+      "name": "ORCID",
+      "url": "https://orcid.org/0009-0004-2189-7440",
+      "profile_id": "0009-0004-2189-7440",
+      "icon": "icon-orcid"
+    },
+    {
+      "name": "Scopus",
+      "url": "https://www.scopus.com/authid/detail.uri?authorId=59455955100",
+      "profile_id": "59455955100",
+      "icon": "icon-scopus"
+    },
+    {
+      "name": "Web of Science",
+      "url": "https://www.webofscience.com/wos/author/record/MVX-2678-2025",
+      "profile_id": "MVX-2678-2025",
+      "icon": "icon-web-of-science"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/usama-ibn-aziz-66b546278/",
+      "icon": "icon-linkedin"
+    }
+  ],
+  "academic_profiles_note": "On the site, every profile link except Google Scholar goes through a google.com/url redirect; the URLs here are the real destinations.",
+  "education": [
+    {
+      "institution": "University of Chittagong",
+      "degree": "Bachelor of Science in Mathematics",
+      "expected_graduation": "October 2026",
+      "cgpa": "3.30/4.00"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Research Assistant",
+      "organization": "University of Chittagong",
+      "start": "July 2025",
+      "end": "June 2026",
+      "highlights": [
+        "CFD modelling of filtration through plastic porous media",
+        "Built numerical frameworks to analyse fluid transport in porous structures",
+        "Contributed to an international journal manuscript on computational modelling techniques"
+      ]
+    },
+    {
+      "title": "Graduate Research Collaborator",
+      "organization": "Chittagong University of Engineering & Technology (CUET)",
+      "start": "January 2026",
+      "end": "Present",
+      "highlights": [
+        "Review research on osmotic dehydration, sustainable food preservation and process modelling",
+        "Handles literature synthesis and thermophysical modelling for an international review article"
+      ]
+    },
+    {
+      "title": "Research Assistant",
+      "organization": "University of Chittagong",
+      "start": "October 2025",
+      "end": "Present",
+      "highlights": [
+        "Developing a digital twin for methane leak detection in Bangladesh's natural gas distribution network",
+        "CFD analysis of branched wellbores using nonlinear Darcy–Forchheimer porous media models"
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "amse-2026-plastic-porous-media",
+      "heading_on_site": "Reaserch 1",
+      "title": "Advanced Computational Techniques for CFD Analysis of Plastic Porous Media Filtration Efficiency",
+      "type": "Journal article",
+      "venue": "Advances in Materials Science and Engineering",
+      "publisher": "Wiley",
+      "quartile": "Q2",
+      "subject_category": null,
+      "impact_factor": null,
+      "impact_factor_text_on_site": "Not specified in the provided paper",
+      "status": "Published",
+      "status_text_on_site": "Published (27 September 2026)",
+      "date": "2026-09-27",
+      "year": 2026,
+      "doi": "10.1155/amse/2131215",
+      "doi_url": "https://doi.org/10.1155/amse/2131215",
+      "authors": [
+        "Aziz, U. I.",
+        "Islam, M. N.",
+        "Karmaker, R."
+      ],
+      "authors_source": "the Manuscripts under Review list on the same page",
+      "tools": [
+        "COMSOL Multiphysics",
+        "OriginLab"
+      ],
+      "core_methods": [
+        "Darcy–Brinkman–Forchheimer flow",
+        "Advection–diffusion with thermophoresis",
+        "Maxwell conductivity",
+        "Coupled transient FEM"
+      ],
+      "grid_and_validation": [
+        "5 quadrilateral meshes, 5k–80k elements",
+        "Change fell to 0.1%",
+        "Trend validation against Tien, Yao and Tufenkji"
+      ],
+      "key_results": [
+        "Filtration efficiency of approximately 98%",
+        "Lower Reynolds numbers improve particle retention; higher flow rates cause earlier breakthrough",
+        "Porosity near 0.6–0.7 gave the best retention"
+      ],
+      "summary": "Simulates how nanoplastics are filtered by polypropylene (PP) and PVDF porous media. Slower flow (lower Re) improves retention, while higher flow rates bring breakthrough earlier; predicted efficiency is about 98%.",
+      "resume_summary": "A multiphysics CFD framework for nanoplastic transport and capture in plastic porous media, coupling flow, heat and particle transport. Reynolds number, porosity and nanoparticle volume fraction all strongly affect efficiency: slower flow retains more particles, mid-range porosity balances permeability against capture, and thermal gradients add capture through thermophoresis. Efficiency reaches about 98% under the conditions studied, in good qualitative agreement with known theoretical and experimental trends.",
+      "images": [
+        "research-1-image-1",
+        "research-1-image-2",
+        "research-1-image-3",
+        "research-1-image-4",
+        "research-1-image-5"
+      ],
+      "listed_on": [
+        "resume",
+        "research-projects"
+      ],
+      "check": "The DOI returned an error when checked on 2026-12-04 (the other four resolved), and the same paper is also listed under Manuscripts under Review (ID 2131215)."
+    },
+    {
+      "id": "jest-2026-mhd-hybrid-nanofluid",
+      "heading_on_site": "Reaserch 2",
+      "title": "Predictive modelling of magnetohydrodynamic heat transfer in hybrid nanofluid-filled corrugated cavities: Implications for energy storage thermal management",
+      "title_on_resume": "Predictive Modelling of Magnetohydrodynamic Heat Transfer in Hybrid Nanofluid-Filled Corrugated Cavities: Implications for Energy Storage Thermal Management",
+      "type": "Journal article",
+      "venue": "Journal of Energy Storage",
+      "publisher": "Elsevier",
+      "quartile": "Q1",
+      "subject_category": "Energy Engineering",
+      "impact_factor": 10.7,
+      "status": "Published",
+      "status_text_on_site": "Published (2026)",
+      "year": 2026,
+      "doi": "10.1016/j.est.2026.123935",
+      "doi_url": "https://doi.org/10.1016/j.est.2026.123935",
+      "authors": null,
+      "authors_source": "Not shown on the site.",
+      "tools": [
+        "COMSOL Multiphysics",
+        "Python"
+      ],
+      "core_methods": [
+        "Galerkin FEM",
+        "Steady MHD natural convection",
+        "Hybrid-nanofluid properties",
+        "RandomizedSearchCV and GridSearchCV"
+      ],
+      "grid_and_validation": [
+        "5 meshes, 12k–42k elements",
+        "35k selected (0.61% change)",
+        "Matches Ghasemi et al. within 0.5% at Ha = 0"
+      ],
+      "key_results": [
+        "Raising Ra increases Nu by 65–80%",
+        "Raising Ha lowers Nu by 40–55%",
+        "Random Forest R² = 0.98, RMSE = 0.107"
+      ],
+      "summary": "Pairs CFD with machine learning to study MHD natural convection in corrugated cavities filled with Ag–TiO₂ hybrid nanofluid. A Random Forest model predicts thermal performance (R² about 0.97 in the summary text; 0.98 in the key results).",
+      "resume_summary": "Hybrid CFD and machine learning study of MHD natural convection in corrugated cavities with Ag–TiO₂ hybrid nanofluid. Tuning cavity geometry and nanoparticle mix improves heat transfer, and a Random Forest model gives fast performance predictions with R² of about 0.97.",
+      "images": [
+        "research-2-image-1",
+        "research-2-image-2",
+        "research-2-image-3",
+        "research-2-image-4"
+      ],
+      "listed_on": [
+        "resume",
+        "research-projects"
+      ],
+      "check": "DOI resolves to the publisher (checked 2026-12-04)."
+    },
+    {
+      "id": "rineng-2025-hump-cavity",
+      "heading_on_site": "Reaserch 3",
+      "title": "Numerical investigation of mixed convection heat transfer enhancement in a square cavity with a hump-shaped heated bottom wall",
+      "title_on_resume": "Numerical Investigation of Mixed Convection Heat Transfer Enhancement in a Square Cavity with a Hump-Shaped Heated Bottom Wall",
+      "type": "Journal article",
+      "venue": "Results in Engineering",
+      "publisher": "Elsevier",
+      "quartile": "Q1",
+      "subject_category": "Engineering, Multidisciplinary",
+      "impact_factor": 9.8,
+      "status": "Published",
+      "status_text_on_site": "Published (2025)",
+      "year": 2025,
+      "doi": "10.1016/j.rineng.2025.107410",
+      "doi_url": "https://doi.org/10.1016/j.rineng.2025.107410",
+      "authors": null,
+      "authors_source": "Not shown on the site.",
+      "tools": [
+        "COMSOL Multiphysics"
+      ],
+      "core_methods": [
+        "Galerkin finite element method",
+        "Penalty formulation",
+        "Segregated solver",
+        "GMRES + ILU",
+        "Re 1–100",
+        "Gr 10³–10⁵",
+        "Pr 0.015–10"
+      ],
+      "grid_and_validation": [
+        "6 meshes, 8.4k–54.9k elements",
+        "M5 (40,526 elements) used",
+        "0.46% change",
+        "Trends match Basak et al."
+      ],
+      "key_results": [
+        "Hump raised average Nu by up to 45% (17.84 vs 12.30 at Re = 100, Gr = 10⁵, Pr = 0.7)"
+      ],
+      "summary": "A hump on the heated bottom wall of a lid-driven square cavity raises the average Nusselt number by up to 45% (17.84 vs 12.30 at Re = 100, Gr = 10⁵, Pr = 0.7).",
+      "resume_summary": "Finite element simulations of mixed convection in a lid-driven square cavity show that a hump-shaped heated wall lifts heat transfer by up to 45%, which is relevant to electronics cooling and energy storage.",
+      "images": [
+        "research-3-image-1",
+        "research-3-image-2",
+        "research-3-image-3",
+        "research-3-image-4",
+        "research-3-image-5"
+      ],
+      "listed_on": [
+        "resume",
+        "research-projects"
+      ],
+      "check": "DOI resolves to the publisher (checked 2026-12-04)."
+    },
+    {
+      "id": "icmere-2025-shell-and-tube-nanofluids",
+      "heading_on_site": "Reaserch 4",
+      "title": "Enhanced Thermal Performance of Shell-and-Tube Heat Exchangers Using Fe₃O₄ and Al₂O₃ Nanofluids: A CFD-Based Comparative Study",
+      "type": "Conference paper",
+      "venue": "SciEn Conference Series: Engineering",
+      "conference": "ICMERE 2025, Proceedings of the 8th International Conference on Mechanical Engineering and Renewable Energy",
+      "volume": "4",
+      "pages": "35–40",
+      "publisher": "SciEn Publishing Group",
+      "status": "Published",
+      "status_text_on_site": "Published (Conference Paper)",
+      "date": "2026-08-02",
+      "year": 2026,
+      "doi": "10.38032/scse.2026.4.24",
+      "doi_url": "https://doi.org/10.38032/scse.2026.4.24",
+      "authors": [
+        "Asaduzzaman Sakib",
+        "Usama Ibn Aziz",
+        "Md. Samin Khan Hridoy",
+        "Fahim Tanvir",
+        "Swagoto Ray",
+        "Mohammad Nahidul Islam"
+      ],
+      "authors_source": "the publisher's article page, https://scienpg.com/scs/index.php/engineering/article/view/scse.2026.4.24, which also gives the publication date",
+      "tools": [
+        "ANSYS Fluent",
+        "Origin"
+      ],
+      "core_methods": [
+        "3D conjugate heat transfer",
+        "Laminar flow",
+        "Maxwell conductivity",
+        "Einstein viscosity"
+      ],
+      "grid_and_validation": [
+        "4 meshes; fine mesh chosen",
+        "Fine-to-finer Nu difference under 4%",
+        "Within ±8% of Shah–London, Sieder–Tate and Najim et al."
+      ],
+      "key_results": [
+        "Fe₃O₄ outperformed Al₂O₃ throughout",
+        "h = 306.95 vs 219.38 W/m²·K at φ = 20%, Re = 1000 (about 40% higher)",
+        "Up to 318% higher heat transfer than water"
+      ],
+      "summary": "Compares Fe₃O₄ and Al₂O₃ nanofluids in a shell-and-tube heat exchanger under laminar flow. Fe₃O₄ performs better throughout, with a heat transfer coefficient about 40% higher at φ = 20%, Re = 1000 (306.95 vs 219.38 W/m²·K) and up to 318% more heat transfer than water.",
+      "images": [
+        "research-4-image-1",
+        "research-4-image-2",
+        "research-4-image-3",
+        "research-4-image-4"
+      ],
+      "listed_on": [
+        "research-projects"
+      ],
+      "check": "DOI resolves to the publisher (checked 2026-12-04). Not listed on the Resume page."
+    },
+    {
+      "id": "nept-2024-markov-precipitation",
+      "heading_on_site": "Reaserch 5",
+      "title": "Forecasting Precipitation Using a Markov Chain Model in the Coastal Region in Bangladesh",
+      "title_on_resume": "Forecasting Precipitation Using a Markov Chain Model in Coastal Bangladesh",
+      "type": "Journal article",
+      "venue": "Nature Environment and Pollution Technology",
+      "publisher": "EM International",
+      "quartile": "Q3",
+      "subject_category": "Environmental Sciences",
+      "impact_factor": 1.01,
+      "status": "Published",
+      "status_text_on_site": "Published (2024)",
+      "year": 2024,
+      "volume": "23",
+      "issue": "4",
+      "pages": "2201–2209",
+      "doi": "10.46488/NEPT.2024.v23i04.024",
+      "doi_url": "https://doi.org/10.46488/NEPT.2024.v23i04.024",
+      "authors": [
+        "Al Mamun Pranto",
+        "Usama Ibn Aziz",
+        "Lipon Chandra Das",
+        "Sanjib Ghosh",
+        "Anisul Islam"
+      ],
+      "authors_source": "DOAJ-based library records (AGRIS, Northumbria research portal), which also give the volume, issue and pages",
+      "core_methods": [
+        "Four-state Markov chain model"
+      ],
+      "data": "Annual rainfall, 1994–2023, six coastal cities in Bangladesh",
+      "summary": "A four-state Markov chain model forecasts annual precipitation for six coastal cities in Bangladesh from 1994–2023 rainfall data.",
+      "resume_summary": "Four-state Markov chain model of annual rainfall in coastal Bangladesh, intended to support climate adaptation, water resource management and agricultural planning.",
+      "images": [
+        "research-5-image-1"
+      ],
+      "listed_on": [
+        "resume",
+        "research-projects"
+      ],
+      "check": "Library records give the publisher as Technoscience Publications; the site says EM International."
+    }
+  ],
+  "manuscripts_under_review": [
+    {
+      "authors": [
+        "Muhury, R.",
+        "Aziz, U. I.",
+        "Akter, F.",
+        "Deb, U. K."
+      ],
+      "title": "Advances in Osmotic Dehydration: A Comprehensive Review of Mechanistic Insights, Process Modeling, and Multi-Technology Integration for Sustainable Food Preservation",
+      "journal": "International Journal of Food Science",
+      "article_type": "Review Article",
+      "manuscript_id": "9596713",
+      "status": "Under Review"
+    },
+    {
+      "authors": [
+        "Aziz, U. I.",
+        "Islam, M. N.",
+        "Karmaker, R."
+      ],
+      "title": "Advanced Computational Techniques for CFD Analysis of Plastic Porous Media Filtration Efficiency",
+      "journal": "Advances in Materials Science and Engineering",
+      "article_type": "Research Article",
+      "manuscript_id": "2131215",
+      "status": "Under Review",
+      "note": "Same paper as Reaserch 1, which the site marks as published."
+    },
+    {
+      "authors": [
+        "Aziz, U. I.",
+        "Islam, M. N.",
+        "Karmaker, R.",
+        "Ahmed, S. F."
+      ],
+      "title": "Thermal Efficiency of Mixed Convection in a Norman Window Cavity under Uniform and Non-Uniform Heating Conditions",
+      "journal": "The Canadian Journal of Chemical Engineering",
+      "article_type": "Research Article",
+      "manuscript_id": "8478670",
+      "status": "Under Review"
+    },
+    {
+      "authors": [
+        "Aziz, U. I.",
+        "Khan, F. F.",
+        "Hridoy, M. S. K.",
+        "Islam, M. N.",
+        "Ahmed, S. F."
+      ],
+      "title": "Synergistic Thermohydraulic Enhancement of SiO₂–Water Nanofluid Flow in a Wavy-Bottom Corrugated Channel Using Optimally Inclined Baffles",
+      "journal": "International Communications in Heat and Mass Transfer",
+      "article_type": "Research Paper",
+      "manuscript_id": "ICHMT-D-26-06805",
+      "status": "Under Review"
+    }
+  ],
+  "ongoing_projects": [
+    {
+      "heading": "Project 1: Machine Learning & CFD Integration for Thermal Enhancement",
+      "authors": [
+        "Aziz, U. I.",
+        "Tasin, A. M.",
+        "Saha, M.",
+        "Ahmmed, M. S.",
+        "Islam, M. N.",
+        "Ahammad, J. M.",
+        "Ahmed, S. F."
+      ],
+      "title": "Heat Transfer Enhancement in a Rectangular Channel with Square-Shaped Humps and Inclined Rectangular Baffles Using Cu–Water Nanofluid and Machine Learning Prediction",
+      "status": "Manuscript in Preparation / Under Review (TSEP)",
+      "focus": "Turning transient thermal and flow data from high-fidelity CFD into machine learning surrogate models for faster design optimisation."
+    },
+    {
+      "heading": "Project 2: Advanced MHD Convection and AI Modeling",
+      "authors": [
+        "Aziz, U. I.",
+        "Islam, M. N.",
+        "Ahmmed, M. S.",
+        "Khan, F. F.",
+        "Ahammad, J. M.",
+        "Ahmed, S. F."
+      ],
+      "title": "Computational Analysis and Machine Learning Prediction of MHD Mixed Convection of Al₂O₃–H₂O Nanofluids in Corrugated Parallel Channels Under Inclined Magnetic Fields",
+      "status": "Active Research Phase",
+      "focus": "Numerical modelling of coupled PDEs for multi-component MHD flows, combined with predictive AI."
+    },
+    {
+      "heading": "Project 3: Thermal Systems & HVAC Optimization (Independent Initiative)",
+      "lead": "Aziz, U. I.",
+      "title": "Computational Modeling and Design Optimization of Data Center HVAC Cooling Architecture",
+      "status": "Numerical Computation Suspended (Theoretical Modeling & Boundary Setup Completed)",
+      "focus": "Hot/cold aisle containment layouts and thermal recirculation, aiming to cut cooling energy in high-density data centres.",
+      "note": "Full 3D high-density CFD runs are paused because local HPC hardware is limited."
+    }
+  ],
+  "current_projects_resume": [
+    "Heat Transfer Enhancement Using Nanofluids",
+    "Machine Learning Prediction of MHD Mixed Convection",
+    "Digital Twin for Methane Leak Detection",
+    "CFD of Plastic Porous Media",
+    "Sustainable Food Preservation"
+  ],
+  "skills": {
+    "Simulation": [
+      "COMSOL Multiphysics",
+      "ANSYS Fluent",
+      "MATLAB",
+      "SolidWorks",
+      "Fusion 360"
+    ],
+    "Programming": [
+      "Python",
+      "C++",
+      "NumPy",
+      "Pandas"
+    ],
+    "Research Methods": [
+      "Computational Fluid Dynamics (CFD)",
+      "Finite Element Method (FEM)",
+      "Heat & Mass Transfer",
+      "Porous Media Modelling",
+      "Digital Twin Modelling",
+      "Machine Learning"
+    ]
+  },
+  "honors_awards": [
+    {
+      "award": "Bronze Medal",
+      "event": "Duke of Edinburgh's Award",
+      "year": 2025
+    },
+    {
+      "award": "Participant",
+      "event": "University Physics Competition",
+      "year": 2025
+    },
+    {
+      "award": "4th Place",
+      "event": "KIBO JAXA Robotics Competition",
+      "year": 2023
+    },
+    {
+      "award": "1st Place (Divisional)",
+      "event": "NMST Science Quiz",
+      "year": 2017
+    },
+    {
+      "award": "Talent Pool Scholarship",
+      "event": "Junior School Certificate",
+      "year": 2017
+    }
+  ],
+  "files": [
+    {
+      "id": "cv",
+      "label": "Download Resume",
+      "original_name": "CV (4).pdf",
+      "page": "resume",
+      "hosted_on": "Google Drive, embedded on the Resume page",
+      "source_url": "https://drive.google.com/file/d/1l8Y5TKmXqj1t7eDdWGbKqRnmqnpSo29S/view",
+      "save_as": "files/Usama-Ibn-Aziz-CV.pdf",
+      "file": "files/Usama-Ibn-Aziz-CV.pdf",
+      "note": "The Drive link sits inside the embed and isn't visible to a text reader. tools/download_assets.py looks for it in the live page and downloads the PDF if the file is shared publicly."
+    }
+  ],
+  "images": [
+    {
+      "id": "about-banner",
+      "page": "about",
+      "section": "Hero banner",
+      "position": 1,
+      "role": "banner",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQemp3CZv-e-tJO4y_C9hsB98toiZdahuVx-L4c1UR3ez_Y2V1w0J8cokpPqKlG-1eK1zCGx6tWf2_ZHnQjXEl-N10ls03XmYiCMVQ_h5LNLv1g-kx-N8QX06vQkgVSUwu9C3ny2s8T6W_OjxyR0TGyQsmMXMbp3i7k40bOxfQT7uPB_NTVIgCuVzllO_3aKyfynPOW6lrtuQ_RT4A",
+      "save_as": "images/about/about-banner",
+      "file": "images/about/about-banner.png",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQftDEpq1JH_70LAx9S8WDNO2C8nvGpYEh6TusJVeeZKKFm5S8ma_l1jY7mN2tfBsZ4N2q3W3ZJ9yisPCCnZh_vFFuN-CNr_Jed2bfPJlXwoFfWCF01MlKonQabxSO8qHvo53-tUEWctVyL2QpNK13UhldD4VN0eM-Oxj4AZQ1o65Yn3rRN3pfvL87xxu7lXEZNoFujq96MievgJtposmzTKe3EMBjHuIrbYc5ASDGY=w1280"
+    },
+    {
+      "id": "icon-google-scholar",
+      "page": "about",
+      "section": "Profile icon row",
+      "position": 2,
+      "role": "icon",
+      "alt_on_site": "Link",
+      "links_to": "https://scholar.google.com/citations?user=WOJUB00AAAAJ&hl=en",
+      "also_used_as": "og:image of the About page",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQdrLaAe8fAVubRWaBFTxddZLLQYcl8S7NIQWewiyc1wvWOfVSqDgo_R4arUq6eG2aUBLtCa-e_KBcTPSfS5vV3DcKtu1X6ni8e0fzIGkmxBDDoEtEBo_nkgDHhVOMj83Pf1JgrHTL0jdUY3NwiPuZcsQH6fbYj0gg691i7CP1tEsi1F9xF1j4QWcpYLdTxGnyfcBZpX9c6NaVEIXTpo",
+      "save_as": "images/icons/icon-google-scholar",
+      "file": "images/icons/icon-google-scholar.png",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQekciMxVr1InNEMRHy9AjLcg0JbiQm-RFd9457fF58JAhleimKlis5LQ03NlMdumbAcynoMh2SZJj3RcdgcwePhMpQqbZAPhD2cKegTSIX-BpniwT9CL9Lp2yuU28icX1ItG2YkqdIxi_LoF3kbwlGu4xr5iOte7rDEJ5VApRIZ_MTGwaqmTYREU1QTaS5bPOp9iaruU2MXIuiuHA"
+    },
+    {
+      "id": "icon-researchgate",
+      "page": "about",
+      "section": "Profile icon row",
+      "position": 3,
+      "role": "icon",
+      "alt_on_site": "Link",
+      "links_to": "https://www.researchgate.net/profile/Usama-Ibn-Aziz",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQcT-bzMReYQfV8Jk8gHGESPmpTGWAPIoBDE-p5Di6qxysfTM4XIzaLDzivDkL7KKeuDBgDtVZywBBbu22NBbsXuagvQNkuMifbo6K6EgYmLaxMrdm6xOb44F6eLO4du-gdBPC_t-VFCdpdKWJgDvGWk4F_O_9MlQZNcUpRNpAe2J7NyG83BwNQEMdJ5J9oREqBL3VUT_Ysm3NMm56F_",
+      "save_as": "images/icons/icon-researchgate",
+      "file": "images/icons/icon-researchgate.png",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQfeN6LfWfHka78yqzicRDIl799nMVR3xH_OtLgmM_gQju0IJVaB8bKOHHZsSL60PeJj_1TR122z6ZfmkPcyBy1sSwTiOvpRdlUF0ATD0CnxURpuhNPkwDK4cabEY_J7TCLWRizKcM_NqHxQwNZm3UBrmuXRJhYG37venawdNmyMBglDDcNEyfG9u6L07tIqj2pdBJFa60iPqhLrzMRw"
+    },
+    {
+      "id": "icon-orcid",
+      "page": "about",
+      "section": "Profile icon row",
+      "position": 4,
+      "role": "icon",
+      "alt_on_site": "Link",
+      "links_to": "https://orcid.org/0009-0004-2189-7440",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQd6rBR_jd4tBwCwAEVShOkPFGOpoTPtEOqEkEFD3fwjDveaQf44SJyMlZ6BSR2-ySbFR7unV5hHv9X3NvHiWDxPkWLxhxuQU2K4hJ2d9gMX-eYlCk6ayFJdoBTYuWh12nh9JDsSpeU__uKnCfe7w9__j6aKFtwa1LPVWK1rKgZzOoGx2c1KZSmVRyOdOmbanDMpMpm6jTRd-lRsIIjn",
+      "save_as": "images/icons/icon-orcid",
+      "file": "images/icons/icon-orcid.png",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQe5kEwd31SQNrXl6r9CH9dm61b60sdMV_sIiaBbeKk00Q65hvC_WG-g6YesfWwt5tOFx_Mi_1j3SEKxTdIjw_sE2AfsHstjfKVDK_aeOpLd0DFQGRrvOIIQsD5Gd1ooZrVchs6g67U0x94ntNeE1RuZgcPMepmZsygWmFPQlQcvNrODqFmmZMLnnXeX6j_5Panl2kBgbDeNyar4UeTM"
+    },
+    {
+      "id": "icon-scopus",
+      "page": "about",
+      "section": "Profile icon row",
+      "position": 5,
+      "role": "icon",
+      "alt_on_site": "Link",
+      "links_to": "https://www.scopus.com/authid/detail.uri?authorId=59455955100",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQfzBU-RWyGILZsKVQG9VGGFH_PZ6i_gpvd50ArH_nOXKaz8L5IWkJiHDYD-ZjvTVzr_SCGWnk7sjNYIPlyAp8SXJNvabFtOb2MMfAcjesUmADID1Z68OoknW1RT7G8TNSkQgb-L-j-n_50dEivxvSYysvEXED4IF3E2Jc3FYUY8TJh5WZ0l9-yw-vYxw_g2_vkKpd9lEidpVTUgMbJn",
+      "save_as": "images/icons/icon-scopus",
+      "file": "images/icons/icon-scopus.png",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQeLukavfetqADqQrhNCE8FU4xJUaY6UQH6oOz7_rJ1crLPIVjHFegvfRzqkXqY_KIwpIhyczYdwekXw_iVwy0SFwCN6nZgD7T4Xj63BNu8zOQ1VD4h9IwBjpIrm_RjwMdgNNkBUzoBoljL4zy5nRazkYetLDIKMv-P5x8BvSueN_H3MG5_Wu-QaVmYztTsIlXEiFNUablzo_aZAAtRk"
+    },
+    {
+      "id": "icon-web-of-science",
+      "page": "about",
+      "section": "Profile icon row",
+      "position": 6,
+      "role": "icon",
+      "alt_on_site": "Link",
+      "links_to": "https://www.webofscience.com/wos/author/record/MVX-2678-2025",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQduPpOpRDOj2ZsMRc5DuYva86TH3lmbKgHj0-YONmme4V7qCVRzcJws-GX-xvsxLINfzDR5wR9nnOh0lQw6p9spI5gEJ4coxfsrm5Eaak6ZnpTIYsRRVT_R8tsEW3WmGTopGnFnfUr25IH0KMr2o4pxteefBblZQqsMbmJQwA-laLvUdwQtH9XQ4LOmbFCAVxK7eQVbm9S2e0u8roVFhDqrMthE0g5hlmxgqkd-Dcc=w1280",
+      "save_as": "images/icons/icon-web-of-science",
+      "file": "images/icons/icon-web-of-science.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQeusc6EIDgFfk5iH6OeBCQux7y4lQn_KO-swBW4WemmhsI4FR6NsY2-lLKDjid8jG9y-9bCOdIWoY4o3PF8O0P8X4WUVcxvubCzqx4NymAI0EK5ZijAkDzkLIFN9zHpiPzYWY5TaxqUFYgpqRkCNTkHULiHXVRS3MVnAWni0iWBpCQ3XWJ51Dy84FJSwHTdCtfnvSpGZw6fQ1FV48r9"
+    },
+    {
+      "id": "icon-linkedin",
+      "page": "all pages",
+      "section": "Contact block",
+      "position": 1,
+      "role": "icon",
+      "alt_on_site": "LinkedIn",
+      "links_to": "https://www.linkedin.com/in/usama-ibn-aziz-66b546278/",
+      "note": "Google Sites' built-in social icon (white, 44 px).",
+      "source_url": "https://ssl.gstatic.com/atari/images/sociallinks/linkedin_white_44dp.png",
+      "save_as": "images/icons/icon-linkedin",
+      "file": "images/icons/icon-linkedin.png"
+    },
+    {
+      "id": "google-drive-ui-icon",
+      "page": "resume",
+      "section": "Download Resume (file embed)",
+      "position": 1,
+      "role": "Google UI",
+      "alt_on_site": "",
+      "note": "Part of Google's Drive file embed, not your own image.",
+      "source_url": "https://www.gstatic.com/images/icons/material/product/1x/drive_2026_32dp.png",
+      "save_as": "images/ui/google-drive-ui-icon",
+      "file": "images/ui/google-drive-ui-icon.png"
+    },
+    {
+      "id": "research-1-image-1",
+      "page": "research-projects",
+      "section": "Reaserch 1",
+      "position": 1,
+      "role": "lead image",
+      "alt_on_site": "",
+      "also_used_as": "og:image of the Research & Projects page",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQcmCsuVNK2IPQ5uR3xvGEsH5xGolrT_6IawWRWtItqqctQTnwc-ZPiRNc1mSAZy_F8ySEZtLhwgZQMuNnt9WxRROzhuMhkPxUoscgXCmcuJQnKneWsiqSKTDCVYqF4lBqYoXVmNQvvkHONaes_rohzqHv2WrcTqd6iWuV9GsxshBnPr6KgdBhw_4Pm9Isr3xSTAxzLVblfALzhwBTnk0dDBI_9EM-3YENQBgqJNY0c=w1280",
+      "save_as": "images/research/research-1-image-1",
+      "file": "images/research/research-1-image-1.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQekcsJMm2o95hfeJrMAbcCgfMKjPW9q3xRo1HSkg-jHot6ZxAfBCOlTZJ6LzxSlXcXon4VzOSN6hjEkhyDYvAchvBUZyxPxFQl0KyAUi0WiycD38Na66FQaC6c45D7-GzybHqcNxuYHtdD3n24-IVXi1Oz95RnyHr9eHW2-tACWs8VLZa32sqthsLEJKVFCpiGsmTQP5ITYq4gFqca8JKNhV854eJ3m85NhkLlgPuY=w1280"
+    },
+    {
+      "id": "research-1-image-2",
+      "page": "research-projects",
+      "section": "Reaserch 1",
+      "position": 2,
+      "role": "figure",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQc15p9rDyD1l5DnjONHLcw7KTyRLh4HqeZlczpBoFipN5c3fcSSfqtN2JrEeBIUmPo43ZRX2OG35hgMUzDpm4AXODbA0RedAojdF0-66DRxWrt7knmhS5CZYr3mN7ge97GVLA4375BBJptMn7k9zNgUUhx9jVV1Qzr8jenP4adAQnLYOP7VBFeqIySy_k6VENo4CtWyfhbuWCjZmm0dBTG3ARfy0T3TdgZ_ecvAyIY=w1280",
+      "save_as": "images/research/research-1-image-2",
+      "file": "images/research/research-1-image-2.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQf78vLUFEIxT3h2jwh2IdW1IBBZTzxUcVuLkMvWTAAIY3E4zFqMbQgLrOJXV9DyPdmCrcZr3kgy8R9aW6roNX5NWiGoz9cXpKT3cX7mIXo6Pol9KPnNBw-y5WlWkJNsaORp-242KTd0WgGdPsDQCShnhxJqDB3Fmvux_jDfJP6SXwNBTXPk9Lns3K2OO0CrJMN51gTVI88DXZ5Dt_NOOifR9kEhTw2Du6Ua1cmEZJ0=w1280"
+    },
+    {
+      "id": "research-1-image-3",
+      "page": "research-projects",
+      "section": "Reaserch 1",
+      "position": 3,
+      "role": "figure",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQegQiNRVDWELdP1thzsPMr_ByTRwbuGanFvIRso13LXPGsyo4ik82S_ySkrITZu7UJjkrwEo3nXdJjdquBYN1_VKuCRoiKMTnchvW4EPazcrvUiYuKuyBZPQDKIwLqbIu3-hTxYT-JOCr-U2jmLk3rQ4Lq-23M3WsSwx4qKdeRLWmn8OYGElFS9BTGcBuRX2pwTKQ07CNB_jiIvr3uOc18Wp1ViYhOafJjH10pLaTs=w1280",
+      "save_as": "images/research/research-1-image-3",
+      "file": "images/research/research-1-image-3.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQc98fdPa8YwJHN3OiqIs79O0xWXWPWpLPOVjelzptCndfPAf1a2Q8eDsa2_MsetKjYLzVxOrth2GLDeDqXZ5hA8O1SS0tOZRmVaa_vp05zNTJ0fgk1UySU1ylqim-zhHErOR0z3BLeym67FSHZSExfnVXgUuRE06yhz7TTvfg6vk7Y8zwDSJzZ_9FLgmwMeNKp7Fzf9qi4hYXuxsnj0Q97xkjS6fZSrRIA7qYB6pNs=w1280"
+    },
+    {
+      "id": "research-1-image-4",
+      "page": "research-projects",
+      "section": "Reaserch 1",
+      "position": 4,
+      "role": "figure",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQe3rKgKCY13Jg2-pwVYTISMEZxfUhNxYilbvo0gmZOcUBKPi0aXtJtOf0hDIqqNgQnCgD_jKjLyFDMQpkm8_MyWZGraVlenO69CIglGdfVpVE5tTJKquQqvjOx0bulGAjnfl6k_sXuLQsQQFgnGSZdOl6xEqq_oy_54i5t_SRI-_Gg7p4yXyTODlFXDsfuIfoH55V0sgLDi-leTJDcjD6833ZfBR0OG1wlx0aarrJE=w1280",
+      "save_as": "images/research/research-1-image-4",
+      "file": "images/research/research-1-image-4.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQcr2tB_S4BXzErgXo_5GFXiD-vcxzwFyjFhgix1n5l8OsbjJ-02KqKnnHxW0Vzm5UJ-2KS5_lNlnI6LxjEXOlPrLE_jgDsgFQbqLPYIBJh-PdCLcZJU2WWpYL3mgcuDFRFYyzIkSoA_gcCZcUFzxapMB94jDFsgDWuUUb7PzSy7vhZQen-luoJlwIU7ZBO-aTQaa0nQTlijHrF3ksocIUrefk-sEzc9oqCWQrOLx0E=w1280"
+    },
+    {
+      "id": "research-1-image-5",
+      "page": "research-projects",
+      "section": "Reaserch 1",
+      "position": 5,
+      "role": "figure",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQdy5Hbu9R9YRfs2PNGmfvuW648RFUbiYZPiMQZohxUCOxoM24btP6N_D7gbrpkC45ci2ji3D6YitUH8daU7Mq7ZZXtDAh4aZRUxUJ_GKUa-dSXaLnALt3gnMM8P8QACci5vBN-oNUhro8AhdV5uAZRKM3pTqhAN2dwCMqlD-zyBECDdF7fl3Du2dKgCQAFWlc7VFiBSGbIIaNztkZoo6G0SDJlclnZTD70dRKFX=w1280",
+      "save_as": "images/research/research-1-image-5",
+      "file": "images/research/research-1-image-5.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQeJMi-AbZ9k-5AlPyhH7xfURG93SMIxNGpuAES70vZytKK95ZpCggwaYupYf9h5W9WnQyPYV3RLWUJFWU6Qj9pRZKuS1RDKVOFL-ov41666ZECpyo6D64Xu5HnY7tzO1lv8-0RiXdgsx6IFtJXOFFgwWkGtaO77-V-srHL7QyKMv9p6yoYF1sU9tcONoLAtqdqqnhKj9HnYwlNxB6X1r-2Sv3IjwD2qqj7MoIaK=w1280"
+    },
+    {
+      "id": "research-2-image-1",
+      "page": "research-projects",
+      "section": "Reaserch 2",
+      "position": 1,
+      "role": "lead image",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQdIdSZyN-zDlHxNSA0Jx8e00jFkNy5Lp8YnrXCorz9od37WDyTnS11UUezIjdB_oK5dNCKgiVHd05ZJSALVkgJKZBvEzIPg4hI_PxDRrOpNbvrZ3yzKCgzdqx60vW8fc3S8UdPpcEz3uh9OP0M6nzdtlNzbivE2R1__JAhlyvkaJiTPMbV745-0WgvqKl25AMHViYHWBtFJn-mLxJG-icGFVJD1kIn_KUnU91QR7pE=w1280",
+      "save_as": "images/research/research-2-image-1",
+      "file": "images/research/research-2-image-1.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQeeYHFT291ualFCFEj9NWxoC28NKY_ltLhTdmkbmwor8NkuR507AgyBkWazZdoqz8Y_4N1MtZOm92h6ukaIbu039inNmRYWR0Xgry9PQyM9UHMkAloGqTwJKmiQY6SC0bpuObZt7dYCCSkllTCZ5AALHmZQ32n44PE71UHaGU3gynPLXN1L7rwpiF26uutqnrsgSRy3BTY6ArpzlhEEGfhIu4mR2pT93USG85ndypA=w1280"
+    },
+    {
+      "id": "research-2-image-2",
+      "page": "research-projects",
+      "section": "Reaserch 2",
+      "position": 2,
+      "role": "figure",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQfpZRGq7Da2rXcDtm7c6QdTjC3DSK4YhwSu7mV8h89n6jl2p-2LgB3gvno-VkwXW5XMWTseicRIb5OV3uRYxIAzLsm6XqxL36FCM8EOJKNA0ggMWu4Z-4RH1WNLZBfexEZUIubME-iOu3xwyiVOj32Li4xfZ8fQ1bw4_bmEpPYPlwZmwivJmvqud0SLAC4KimgL6UMjEC8APb6FAguj_wXIrglBfr5-uSIyo87_Ik8=w1280",
+      "save_as": "images/research/research-2-image-2",
+      "file": "images/research/research-2-image-2.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQcQ5xO1tjyhjn0p_JN8_jAKMIksCdYy1VbK7bqpocc2c8N1uqg5VQt568qoDKRvFHsJMTmXGXbp5jFj0f8gAOAyb96yhYPLdd0TGfbRMyX2vy32V8UR4fzWydsrXGkTxpjI9HNRlE-nm4cm3xwcK_Z1kPk71z9RIzCCRbsZ4BgNCSghY-WL-c1zxGLrKh2dViuIwd0M4otkd-1VqUksdLE5hqQkwEH6OloafXSFUyI=w1280"
+    },
+    {
+      "id": "research-2-image-3",
+      "page": "research-projects",
+      "section": "Reaserch 2",
+      "position": 3,
+      "role": "figure",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQd3AWyl4gNfQ0zKhi0Ul1HFoq1hi6NFtnSiXMbEn9je1-WTXdiqz8pvquqZRBfjiny5A3idsnBUghqsZjgT1LsoK8Y46iRpctWPjENNyAJusj5p-caOT0Xe0tFSxdoZ-k3e5jydXgikBVhRE9IrtjyocDw6KVQ1kS9OV6gzlCw9X6bjX4faZpP77TP5zqxvO0AAV6lEnTWadw8qIw-eUBQaeOMBB5J9zsWTUhen=w1280",
+      "save_as": "images/research/research-2-image-3",
+      "file": "images/research/research-2-image-3.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQd0xenU-h_mqS7TQgKRfDzQold4HouiJE6W31gpZ_sIoL2BGOmFUvBFymIuWS_vjPRQGb1s3TTFCe41qioPQNCf-TUfQOR_QDpPA6qc43iEvbXZLfuJw5hTnBdRpwCLQo5Z1bVC3e5Da8vKz5U_8u9XtCBekYLkzXKqTHKZkWZYicSn0D1vMTJ01UmODV76yigt6BZXVP37EWEQbvbQxuG0QgKyymLqGIBN1QKK=w1280"
+    },
+    {
+      "id": "research-2-image-4",
+      "page": "research-projects",
+      "section": "Reaserch 2",
+      "position": 4,
+      "role": "figure",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQfERwhZpjCc82pjqEtCMNVnO5urzswHwyZwvbsIG4QiooBFen3mg0RndlB3FPtp2rDQJBIpPi7kJdWXdJNQVhqEIvrI1aE7BJFUIITOZXMy2Lq9zgHPH8YsBdUCVjwK69_-2bmiP-tkDuYoF-dkQHM8XQUGikTZqf0UJ4gneuAO6bZSC1ZkFEqOF1r4ZK0sYSDMb1dBsFJwCJsuPT_IrzuC2FwGl1tEqYgipId3=w1280",
+      "save_as": "images/research/research-2-image-4",
+      "file": "images/research/research-2-image-4.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQcN_vWQI44CGjU1plmJs8HajMLx9_SjEL10ov7g-G_L-QvBYslsk2GbNppX-R1IUeNP96GaWsfO47TsNicRJIAcwwPQQdwg15D7hflQ7N9h_gCQSUaoYncuFQvhZfbyf6RIajCIRg5JNEtqjiPkbOSg363HipCZz9Rge2Fi9mSf6wZ98loYlt9z_FTh9eaoOU2edf7n3LpWQIpPU77oHkXC81pPZzajD5aXowIN=w1280"
+    },
+    {
+      "id": "research-3-image-1",
+      "page": "research-projects",
+      "section": "Reaserch 3",
+      "position": 1,
+      "role": "lead image",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQddcJd0pudjoDu1zLMMmyNkYFNQimFInly0KD6TAyweCKWMQXKlGalG2bRizgwFHxsqng4zgvNdZW8dyEE4r-4ur6koQXtPPnuEmw_kQYtYyDGL1B7bUuYRHoVV3h3xu3Gtq-Dthm4GbvDongZkUHU1IcSr8AvfAoHJCOcEBYA78HGyNL4DkBYgQhj7-ziXKTWv4wUe8QJ8JXdQMVALl5bF5-SMLiQWhBMc1CRLLJw=w1280",
+      "save_as": "images/research/research-3-image-1",
+      "file": "images/research/research-3-image-1.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQc2oaGM_CpoSG-XZgmo4s8msG8gf0q-cgoEKr_1k7nokYvrn6e3fK1wEihffSCjZ71qM_hQVn6HjdxH7gFWiqPlOYBCwviJFAqbIfQu6up6IfC4kMQHsP1g4ZqQrD1pq1lgcS2K5dtjqHpkHBVIRaii7WJ8WA4Wi_RU6sKhUQkKKAv1KbycB30IoD0Wb-bO8D6BLrhrNy4VYnQw42hvVjdwX57dOM4ssH2ZkBkFIlw=w1280"
+    },
+    {
+      "id": "research-3-image-2",
+      "page": "research-projects",
+      "section": "Reaserch 3",
+      "position": 2,
+      "role": "figure",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQfOWELVC1ahHtfWC6mez8o8wq_ODPtNp7pZA68wYgjwU62VUlf3Vs3lsG63okXwhoguCtQFlDtFrMfUtbN2zVqDCcjQ7sj7Dvc5bV6OEqOjqCuEKX2j4K8R2QkGeyKOztYFTB7CojMeMvPWcFR1FmrsSTo4Ul4w7Lg4eKjeRyfWcVBEL2R1jmLkaNX_OGICrILH_LImn8fntw9Gk_Qv1-IitDAFuKHOPX_msanjOMU=w1280",
+      "save_as": "images/research/research-3-image-2",
+      "file": "images/research/research-3-image-2.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQeW5KTMHz-0Dmu05zUeTrpOEhFbtT7WwlVZ-kq5YRm_sY4uuiEMB3mBd1hG17Hbvzu9KUU3qJf9fKJemg02sGp8cHBQ5JdXj56go3mHFnVI4vdipy_wO3P5fhdkshiZQH7Y_E-RX33OpKqH_sjuJwHdOs5pYjS6SZzN4TpinJnAihzE4UUwZ9Iiu5PoocGMCosBOO6FqCFsf8zSAZTLCwMCoklq7_6bQeaxd5fgtZQ=w1280"
+    },
+    {
+      "id": "research-3-image-3",
+      "page": "research-projects",
+      "section": "Reaserch 3",
+      "position": 3,
+      "role": "figure",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQd68MfwroWEaUNGKaaPK1S8H83Xr7z1tGXcLXsXtP-B05_RGvNB3ZJbNWrhcvK3pnLXa8HUk4UXxLKeTcXR8TTmggHA4-aDNZFc8H6S451S1v4Yp_GWw1w6ncXYix4NNW7UL0z0qrS9GkX2u-EOQmT6r3VcZiRN4sVRqVlpyKdOCk17U8nJYtiuAsW9P0FHpkVDgyCatBGQnDMsH9NcWiMVo6M2XvdvJDgO3Iv_RuM=w1280",
+      "save_as": "images/research/research-3-image-3",
+      "file": "images/research/research-3-image-3.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQcpoeVOAylLBrKw_RzvJXidBb4JsCZjBbX1E2CDHfEWoHE6cs1KrRPz6M2trDchme_u8vbTCr7cY8PxzTAb9C4zspca3YgzGgln_p0Tm6bW0rbcM_T47ZKRnSG0eR4kwe0OFuz1vuO_o5eFDT9cDDEzuVQvl9ouf8EQq3QUfDO7x82CKCiOfgSoRWvHpH8kjC2OE3lL_xmxs-_eFcbmj7YiXp-Bu-a03FjVDu_MJp8=w1280"
+    },
+    {
+      "id": "research-3-image-4",
+      "page": "research-projects",
+      "section": "Reaserch 3",
+      "position": 4,
+      "role": "figure",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQd7meF9Klr9FoQkJgM7HWELFQ7FeyQYbN29yMpxejQ7rEGsh63vdIaOYVogFMEasYYLuhuyzU6MHQT7NOh4EEOPxRn7TcANGTLe-RNwEwFAhA0XGAbXaizfmIT2yopk4F-fersFYfAA7goGifajw0LefIJxAUWS_IiYvtlXQ4LxfyQzhVd16Wg0el1xRB1N-OoJxNF8psioU8AOV-fVkK5GwHLk0wW0-wHMPln0=w1280",
+      "save_as": "images/research/research-3-image-4",
+      "file": "images/research/research-3-image-4.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQdqxwR7vdmReXc6xRKN709mOr-euiYDMAoRXOri-mQE2r1ZsS4U81Ozaj5b6agLNwbZID5R_wGwFL16fA_iSdHXdyaDK6ErwQxCU3fSBL0Cap9WPseZpI23WVaOisuPkBHkvq7sHu-11fsko8qyfX8NBRS6I2ZX4wdhzh7Q7xin77JvX9JWt16h3mdhBy-JocUtHIENe2qPsjiYe9WqVE2zIFiyQp5ttqHLSjwx=w1280"
+    },
+    {
+      "id": "research-3-image-5",
+      "page": "research-projects",
+      "section": "Reaserch 3",
+      "position": 5,
+      "role": "figure",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQeX6zHgDAT-knqIbV6Bd3zkxnEzVxWRjTj3QkfP5hNhPdPgf4TN8Zhnk6PHr7GZPPmHiVZfbWprgTr012A9clHYkSPS2GSIQVk-ARj7oXJrpN8ufG0b8ONIqhigzejDBW_jfhK2mfeLG8_o1lUqoA6pAUPbMv0aQY8vrFuM0aJhuEBpy8ceg7N6-YTD3qjiHf-K0UDDtUwZqtiqT6uUK_9qwu83iBVKCr0FnRYj-rY=w1280",
+      "save_as": "images/research/research-3-image-5",
+      "file": "images/research/research-3-image-5.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQcirtFlJehCB46c9c4brNJDxWjm1tkKyyAz2aEONAuY8JwlMkywB602oAZW50sSjtlV2-dnBsXcn5pqm2NPGn9ia38uKDboPuuksPgYvZbmthE5jT-cmZXhXNjuPC3oTrInnyK551C41gRGKwSmvku65O95gRC7snZiJWwAOQJMGCt8ZAlKxTfNwic53i9S5D8p3GeEaqGy77S4mrgVHQJh4M-1qDihCnPl6bDciGM=w1280"
+    },
+    {
+      "id": "research-4-image-1",
+      "page": "research-projects",
+      "section": "Reaserch 4",
+      "position": 1,
+      "role": "lead image",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQdF2MAR9dgmjKyXPxyg_fxooIkv9ATB0LcLLPauON6EdBDKNJhr80q4di0C9f_HwKsxkijU54LodepenMrgmEsZtwhRGkbbFDBaiwmm7gJMeUVbarqpkQ10_L-6E85zGjYeTZMITzw9mT2_cJ1gqw4uUieM-W6HIvHYWhTGpg06sLd5wHtJBmg-AtJ4HqYBYuMSP53hXFGlQv0LQIcSfnsf1gzkSexKTv5POS9I=w1280",
+      "save_as": "images/research/research-4-image-1",
+      "file": "images/research/research-4-image-1.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQeO2dl-wGXAi9wRZKgX_K9bcVpOz7jyYdVLDnCrh2dEeoylk8LNYpofRLahcXS_Iy0kJFQGgzUIAr_HQj-bvkThfIahdn7tuSBxwmDdXdzEzaMISh8hejlekU3d7D1VQ9mrRcyU2jHk0WALCV0r4cQ9oQL2taG_dEZUbwS243o0hHPbQ3DmgAnzUM0SrgCnY9wAzVDhspvP6tW8n7DDf7tZkdbuHlI35Z1D-Ai4=w1280"
+    },
+    {
+      "id": "research-4-image-2",
+      "page": "research-projects",
+      "section": "Reaserch 4",
+      "position": 2,
+      "role": "figure",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQf9LCHM28LMEbWVfMU19ZXFMnfngFzwEms0R8nk-HMM_OduSt7kVGysfdGMk7uHLq-TT_5PZkbLfGhGz3xmlql1sVEelS-bqLnhQIK2qsg8Xr59uZVaSxIyJ78kkS3901t9eA7g4O8TfkxSLyqBabTcf_p5cXF8k4NcyGprtzHfUgwE9kOAM4g4NK-_-y-NmR6IaCYKy39vq3MCAaIZTYKgASjGG9MqMeuvFttmez0=w1280",
+      "save_as": "images/research/research-4-image-2",
+      "file": "images/research/research-4-image-2.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQfDDOCwW9Pw5FQir0Z8vySeeRO-ik4EigNgIA34uuPsN0Hbc_7gu8QOafkuO09oe2nPbOrd7hVKfLjsbes4fuuc8iS3O0AYqfzKVgDC8Du4o9poKLbfLM-U5aBMKw2VumtebKBXGVGfdVv1wi0mMryKKxmjjAKX4ta_3hfWCA29TVDOsb6jTkBxG7yyYNqpYz76eOpNlfiIHkIbvND9s2KB-M8UIpg01Bc-V3mNWS4=w1280"
+    },
+    {
+      "id": "research-4-image-3",
+      "page": "research-projects",
+      "section": "Reaserch 4",
+      "position": 3,
+      "role": "figure",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQcRL4_TjVk_RTtK0pCxLjOggvpepomRGFO44qYRO6gSXHFlzEIFi9pdNQqNPPX_DvThcywqCALFSbCXyxFthc5jd0L6HNNxFV6sTKClTuSKm3N2C9BIueGVPU0ZgEMABCI3AKseNryOJ_-KAOifInXj22CC2uwLTeonD-kItZFWkHpzCuAGHMoOO3QbmOEWu8Ijn61TyEXEIKZoOxzCoQlP5fRQOt3JFoLfdWvh8pQ=w1280",
+      "save_as": "images/research/research-4-image-3",
+      "file": "images/research/research-4-image-3.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQcmeJUpyloVX1cfTUYE1rCUeb8dDr1lZDdd-74fe9z-HclfKcsP1-EydfN8yPKSZFIY8gwbICpF-GJDx1tcVQSdFifOohSeqzlRdlKhePmlMpfWqi_WKw98csdiRj7hd-o7tuTIDKE6zZvqRNZBFKcbivQxbi8piS9YsA0uyGHhTvzffFiwziFZMkpgeraLZZCe-qoA8WofA62PIFy-a5ZX7VRCUrkOdiKkX0YlSpM=w1280"
+    },
+    {
+      "id": "research-4-image-4",
+      "page": "research-projects",
+      "section": "Reaserch 4",
+      "position": 4,
+      "role": "figure",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQcNDgsT5EBDhimD0VYWRI6tyL_s7iqjz_-iJAS3b1UPw3oCltEEBOeH60Pfiroyr3g4BaNwQFElLp-EJZ5KvwMCTW43KqfYaXsiEBDnelw33BpUbTbq0FvK9yKEXxHvn5gNz1CSt6ibMtBtA4RUdfqTU5JHdcrczHhykZMVHjb9bpwUUv8riLnFep381YokqymhcQ3BXPf4ZR3UvJHh5WqzVxExYKSipHoZgDEkWl4=w1280",
+      "save_as": "images/research/research-4-image-4",
+      "file": "images/research/research-4-image-4.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQc4WWHDllGQv4pfh4k5At4o7GY5fchtipf_JJwjalQjapeZeVTgT485w38g2Z_xgfpE46VJauqGxR8S9ajIkbZ3BUz73FyenxvOVhrc-c0y_HjyTgwLTY7mE8bqZrzTYU7uNcPLunixuZNGByR_Oks_dURxiFs8zndnPlsmeo07XyIfMU4W3LWxEwMgVX7EWVDWOEyb83EFd36dMMdoHL_feSjYTnptC4C7R2T55qI=w1280"
+    },
+    {
+      "id": "research-5-image-1",
+      "page": "research-projects",
+      "section": "Reaserch 5",
+      "position": 1,
+      "role": "lead image",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQe9aXCVgvY6GGca_9_EUVqJGhRXVKnMSZJkMHsDC2wj3k2hZw437764B-8upwuQI5SoMZgZw5rb-oXqVGjvY9jkPkoE4SyWiwS1Ep_8xUFcf_g_08CPC0VuUzWfShRiBBzQeisXnJi-hsSGF5PNqw2cbvpQdRtOooemk2klvx71nCbZTcwTMC-FI2dzmYzMsWUSUZzPCajsZ7qH8Aez4ENLAhqUg_B31esp2R-m=w1280",
+      "save_as": "images/research/research-5-image-1",
+      "file": "images/research/research-5-image-1.jpg",
+      "source_url_at_export": "https://sites.google.com/sitesv-images-rt/APXyLQeGjHw1GJ4r0yNZRA0wVYKvWqGdUNGx4ZWhc3DPrAW5ps8Ta7KULK_Q6rSD4LWJ0KByAbIs4iYmZYf6dRb2gqUWPDseTQY_bLuDJvAeigA1fw6Z1jMNIMTQobp2l5ub0HTk5acQwS8UHINgcg93bygWD2YVOZlkosz3QiYz0sK3P04B1bpTPd18LqIKzQFJjwVuwhYWVBhdjB-6AGMffx2x7ajlxKpszBygfr2x=w1280"
+    },
+    {
+      "id": "about-extra-1",
+      "page": "about",
+      "section": "found on the live page, not in the original list",
+      "position": 1,
+      "role": "unlisted",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQdm3eJDlj4s0TES4fWjGGyeesWtukgRCytZYhzNKnjpa3BOfckiruJNTe3o7yiCZquw-j5xJqCD8s16R9GtuQacblRohrTbaPkyWQXt2Ivvo_nM-g8S6wiUWmbd4Hkhff0JcsTYBmW49Mmoe3k37Rh1yAALiSWwldO6PgxLBSPtD_xFJiDsAmL4qq34-c4=w16383",
+      "save_as": "images/extra/about-extra-1",
+      "file": "images/extra/about-extra-1.jpg"
+    },
+    {
+      "id": "about-extra-2",
+      "page": "about",
+      "section": "found on the live page, not in the original list",
+      "position": 2,
+      "role": "unlisted",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQd4wJROk4dyAjno6T5JKwGonnSeTh6RPgJ90Oymvb1xqOZzCSi-dJ-u_m4GfA-wcD2ZEWUCO-Za5IqiWG4SAQ3jlzu7U-3megrULW3LK6_Q_VNY9X1CX4cw0DUbZwnbBAM9ji9al5GJdzTRmNrYINufk7FtWBVHdYzyfwu3G38_N_0-v4uqqjqzAJB-gzU=w16383",
+      "save_as": "images/extra/about-extra-2",
+      "file": "images/extra/about-extra-2.jpg"
+    },
+    {
+      "id": "resume-extra-1",
+      "page": "resume",
+      "section": "found on the live page, not in the original list",
+      "position": 1,
+      "role": "unlisted",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQf8nK_NHSCOY5mPshU3OGJ2MH_T6z8mLw813x7Ct-wu7en7Tr7NcepY2p1EUQgmeEiI9FiqQt7JbFXgwNnfYslQEc0oLnbSXi8z5jAEaZouxA9tei5HdPCvfWoadY-hHKjHXHrxICQtnVEajiVAufHWXMgL_-XdoVbN7a0G1_dcb7oMth1MLFbKWuM3=w16383",
+      "save_as": "images/extra/resume-extra-1",
+      "file": null
+    },
+    {
+      "id": "research-projects-extra-1",
+      "page": "research-projects",
+      "section": "found on the live page, not in the original list",
+      "position": 1,
+      "role": "unlisted",
+      "alt_on_site": "",
+      "source_url": "https://sites.google.com/sitesv-images-rt/APXyLQcaxD8AuUHxHa8NYzTXByXahkb3iWIytrGaBVfRm0ItKjFaLr0dWSbWTgkeurSGTGOCOkDMdnieygJGkHo0wh84o2fdZTXOxHk7lVyV5cvjMlh0c-SiUWyrD3qF_OcXOiN3gL5BW6Md0u0LO_pItcdnyFtPMM75N0iPYV1sNCXUDLHXqa2FbYmBSD1U5hc=w16383",
+      "save_as": "images/extra/research-projects-extra-1",
+      "file": "images/extra/research-projects-extra-1.jpg"
+    }
+  ],
+  "images_note": "In each research block the first image sits above the paper title and the rest are figures. No image has a caption, and none has descriptive alt text. Google serves these images 1280 px wide (the =w1280 ending).",
+  "issues_found": [
+    {
+      "where": "Contact block, every page",
+      "issue": "The address shown is usamaibnaziz@email.com, but the link behind it goes to email@email.com, a placeholder.",
+      "suggestion": "Confirm the real address and link it directly."
+    },
+    {
+      "where": "Research & Projects",
+      "issue": "The plastic porous media paper is marked Published (27 September 2026) with DOI 10.1155/amse/2131215, but the same paper is also listed under Manuscripts under Review (ID 2131215). Its DOI returned an error when checked on 4 December 2026, while the other four DOIs resolved.",
+      "suggestion": "Confirm its status and list it once."
+    },
+    {
+      "where": "Research & Projects",
+      "issue": "The five research headings are spelled 'Reaserch 1' to 'Reaserch 5'.",
+      "suggestion": "Fix the spelling, or lead each block with the paper title instead."
+    },
+    {
+      "where": "Reaserch 2 and Resume",
+      "issue": "The Random Forest R² is about 0.97 in the summary text and on the Resume, but 0.98 in the Key result.",
+      "suggestion": "Use one value everywhere."
+    },
+    {
+      "where": "Resume",
+      "issue": "The Resume lists four publications; Research & Projects has five. The ICMERE 2025 conference paper is missing from the Resume.",
+      "suggestion": "Add it, or label the Resume list as journal articles."
+    },
+    {
+      "where": "Reaserch 5",
+      "issue": "The site gives the publisher as EM International; library records for the journal list Technoscience Publications.",
+      "suggestion": "Check the publisher."
+    },
+    {
+      "where": "Reaserch 1",
+      "issue": "The impact factor line reads 'Not specified in the provided paper', which looks like leftover note text.",
+      "suggestion": "Remove the line or give the value."
+    },
+    {
+      "where": "Reaserch 2, Reaserch 5, Resume",
+      "issue": "Two titles differ between pages: the Journal of Energy Storage paper is in sentence case on Research & Projects and title case on the Resume; the Markov chain paper ends 'in the Coastal Region in Bangladesh' on Research & Projects but 'in Coastal Bangladesh' on the Resume (library records use the longer form).",
+      "suggestion": "Use the published titles."
+    },
+    {
+      "where": "Ongoing Projects",
+      "issue": "Project 1's status reads 'Manuscript in Preparation / Under Review (TSEP)', which names two different stages.",
+      "suggestion": "Pick the current one."
+    },
+    {
+      "where": "Research & Projects",
+      "issue": "No published paper shows its authors.",
+      "suggestion": "Add author lists. Two are filled in here from publisher and library records (see authors_source)."
+    },
+    {
+      "where": "About",
+      "issue": "The page's social preview image (og:image) is the Google Scholar icon, so shared links show a Scholar logo.",
+      "suggestion": "Set a proper preview image on the new site."
+    },
+    {
+      "where": "About",
+      "issue": "Profile links go through google.com/url redirects, and the ResearchGate link carries a tracking parameter (?ev=hdr_xprf).",
+      "suggestion": "Link straight to the profiles (clean URLs are in academic_profiles)."
+    },
+    {
+      "where": "All pages",
+      "issue": "No image has descriptive alt text (the profile icons say 'Link'), and figures have no captions.",
+      "suggestion": "Add alt text and short captions."
+    },
+    {
+      "where": "Resume",
+      "issue": "The CV file is named 'CV (4).pdf'.",
+      "suggestion": "Rename it, e.g. Usama-Ibn-Aziz-CV.pdf."
+    }
+  ]
+}

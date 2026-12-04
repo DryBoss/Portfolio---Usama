@@ -1,7 +1,8 @@
 import { useCallback } from 'react'
 import useCanvasLoop from './useCanvasLoop.js'
 import { createSim, COLD, FLUID } from '../sim/convection.js'
-import { buildLut, HEAT, PAPER } from '../sim/palette.js'
+import { buildLut, palette } from '../sim/palette.js'
+import { onTheme } from '../theme.js'
 import { createTrails, createBatch } from '../sim/threads.js'
 
 // Fig. 1: heat rises from the name.
@@ -17,7 +18,6 @@ const WAVE = { amp: 0.45, period: 150, wavelength: 0.5 } // a slow wave of heati
 const HAZE = 0.5 // strength of the temperature haze behind the threads
 const LIFE = 150 // steps a tracer lives
 const FADE = 0.06 // share of the threads that fades each step
-const THREAD = '222,86,58'
 const BUCKETS = 4 // tracers are drawn in a few shades, one stroke each
 const STILL_STEPS = 420
 const MAX = 5000
@@ -25,8 +25,8 @@ const MAX = 5000
 export default function useHeroSim(canvasRef, nameRef) {
   const make = useCallback((cv, { still }) => {
     const ctx = cv.getContext('2d', { alpha: false })
-    ctx.fillStyle = PAPER; ctx.fillRect(0, 0, cv.width, cv.height)
-    const lut = buildLut(HEAT, 1024)
+    let pal = palette(), lut = buildLut(pal.heat, 1024) // day or night; swapped in place when the theme changes
+    ctx.fillStyle = pal.paper; ctx.fillRect(0, 0, cv.width, cv.height)
     const off = document.createElement('canvas'), octx = off.getContext('2d')
     const trails = createTrails()
     const batches = Array.from({ length: BUCKETS }, () => createBatch(MAX))
@@ -89,7 +89,7 @@ export default function useHeroSim(canvasRef, nameRef) {
           n--; PX[q] = PX[n]; PY[q] = PY[n]; AGE[q] = AGE[n] // swap with the last one, already moved this step
         } else { PX[q] = nx; PY[q] = ny }
       }
-      for (let b = 0; b < BUCKETS; b++) batches[b].stroke(trails.ctx, `rgba(${THREAD},${((0.35 * (b + 0.5)) / BUCKETS).toFixed(3)})`, 0.8)
+      for (let b = 0; b < BUCKETS; b++) batches[b].stroke(trails.ctx, `rgba(${pal.thread},${((pal.threadAlpha * (b + 0.5)) / BUCKETS).toFixed(3)})`, 0.8)
     }
 
     function draw() {
@@ -171,10 +171,19 @@ export default function useHeroSim(canvasRef, nameRef) {
     })
     if (nameRef.current) nameRO.observe(nameRef.current)
 
+    // day ↔ night: new colours from the next frame on; threads already drawn fade out in their old colour.
+    // A still frame (reduced motion) is computed again in the new colours.
+    const offTheme = onTheme(() => {
+      pal = palette(); lut = buildLut(pal.heat, 1024)
+      if (!sim) return
+      if (still) { pending = STILL_STEPS; n = 0; trails.clear(); sim.reset(); api.wake?.() } else draw()
+    })
+
     const api = {
       resize, tick,
       dispose() {
         nameRO.disconnect()
+        offTheme()
         cv.removeEventListener('pointermove', onMove)
         cv.removeEventListener('pointerleave', onLeave)
         cv.removeEventListener('pointerdown', onDown)

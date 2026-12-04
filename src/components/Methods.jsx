@@ -1,10 +1,13 @@
-import { linkedin, nomenclature, sections, tools } from '../data.js'
-import Section from './Section.jsx'
+import { nomenclature, papers, sections } from '../data.js'
+import { href } from '../site.js'
+import Section, { Rich } from './Section.jsx'
 
-// The governing equations (numbered, as in a paper), the dimensionless numbers, and the tools.
-export default function Methods() {
+// The governing equations (numbered, as in a paper), the dimensionless numbers, and how the published
+// simulations were checked (Table 1, built from the papers' data; each study links to its paper).
+export default function Methods({ num, as }) {
+  const checked = papers.map((p, i) => ({ ...p, n: i + 1 })).filter((p) => p.grid || p.validation)
   return (
-    <Section id="methods" num={3} {...sections.methods}>
+    <Section id="methods" num={num} as={as} {...sections.methods}>
       <div className="meth">
         <div className="eqs" data-reveal>
           <h3 className="lbl">Governing equations</h3>
@@ -34,16 +37,25 @@ export default function Methods() {
           </dl>
         </div>
       </div>
-      <div className="tools" data-reveal>
-        {Object.entries(tools).map(([group, items]) => (
-          <div key={group}>
-            <h3 className="lbl">{group}</h3>
-            <ul>
-              {items.map((t) => <li key={t}>{/on LinkedIn$/.test(t) ? <a href={linkedin}>{t}</a> : t}</li>)}
-            </ul>
-          </div>
-        ))}
-      </div>
+      {checked.length > 0 && (
+        <div className="vv" data-reveal>
+          <h3 className="lbl">Table 1 · Grid independence and validation of the published simulations</h3>
+          <table>
+            <thead>
+              <tr><th scope="col">Study</th><th scope="col">Grid study</th><th scope="col">Validated against</th></tr>
+            </thead>
+            <tbody>
+              {checked.map((p) => (
+                <tr key={p.id}>
+                  <th scope="row"><a href={href('publications', `p-${p.id}`)}>{p.short}<span>[{p.n}]</span></a></th>
+                  <td data-l="Grid study"><Rich text={p.grid || '–'} /></td>
+                  <td data-l="Validated against"><Rich text={p.validation || '–'} /></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
     </Section>
   )
 }

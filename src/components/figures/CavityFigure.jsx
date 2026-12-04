@@ -1,7 +1,8 @@
 import { useCallback, useRef, useState } from 'react'
 import useCanvasLoop from '../../hooks/useCanvasLoop.js'
 import { createSim, COLD, HOT, FLUID } from '../../sim/convection.js'
-import { buildDivergingLut, PAPER } from '../../sim/palette.js'
+import { buildDivergingLut, palette } from '../../sim/palette.js'
+import { onTheme } from '../../theme.js'
 import { createTrails, createBatch } from '../../sim/threads.js'
 import Figure from '../Figure.jsx'
 
@@ -14,7 +15,6 @@ const HA_ON = 50
 const GAIN = 0.45 // contrast of the temperature haze
 const FADE = 0.08
 const PREROLL = 150 // steps computed before the first frame, so the rolls are already turning
-const COLORS = ['217,72,47', '15,124,150', '11,26,36'] // warm, cool, near the mean
 
 export default function CavityFigure({ n, caption }) {
   const canvasRef = useRef(null)
@@ -23,12 +23,13 @@ export default function CavityFigure({ n, caption }) {
 
   const make = useCallback((cv, { still }) => {
     const ctx = cv.getContext('2d', { alpha: false })
-    ctx.fillStyle = PAPER; ctx.fillRect(0, 0, cv.width, cv.height)
-    const lut = buildDivergingLut(), map = new Uint32Array(1024)
+    let pal = palette(), lut = buildDivergingLut(pal) // day or night; swapped in place when the theme changes
+    const map = new Uint32Array(1024)
+    ctx.fillStyle = pal.paper; ctx.fillRect(0, 0, cv.width, cv.height)
     const off = document.createElement('canvas'), octx = off.getContext('2d')
     const walls = document.createElement('canvas')
     const trails = createTrails()
-    const batches = COLORS.map(() => createBatch(700))
+    const batches = [0, 1, 2].map(() => createBatch(700)) // warm, cool, near the mean
     let W = 0, H = 0, dpr = 1, cell = 8, sim = null, img = null, buf = null, floorY = null
     let NP = 0, PX = null, PY = null, frame = 0, pre = 0, pending = 0
 
@@ -59,7 +60,7 @@ export default function CavityFigure({ n, caption }) {
       frame = 0
       pre = still ? 0 : PREROLL
       pending = still ? 700 : 0
-      ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = PAPER; ctx.fillRect(0, 0, cv.width, cv.height)
+      ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = pal.paper; ctx.fillRect(0, 0, cv.width, cv.height)
     }
 
     function spawn(q) {
@@ -74,15 +75,16 @@ export default function CavityFigure({ n, caption }) {
     function paintWalls() {
       walls.width = cv.width; walls.height = cv.height
       const c = walls.getContext('2d')
+      c.clearRect(0, 0, walls.width, walls.height)
       c.setTransform(dpr, 0, 0, dpr, 0, 0)
       c.beginPath(); c.moveTo(0, H)
       for (let x = 0; x <= W + 4; x += 4) c.lineTo(x, floorY(x))
       c.lineTo(W, H); c.closePath()
-      c.fillStyle = '#fbe6de'; c.fill()
+      c.fillStyle = pal.floor; c.fill()
       c.beginPath()
       for (let x = 0; x <= W + 4; x += 4) x ? c.lineTo(x, floorY(x)) : c.moveTo(0, floorY(0))
-      c.strokeStyle = '#e06a50'; c.lineWidth = 1.5; c.stroke()
-      c.fillStyle = '#5aa6bb'; c.fillRect(0, 0, W, 2)
+      c.strokeStyle = pal.floorLine; c.lineWidth = 1.5; c.stroke()
+      c.fillStyle = pal.lid; c.fillRect(0, 0, W, 2)
     }
 
     function moveTracers() {
@@ -96,9 +98,7 @@ export default function CavityFigure({ n, caption }) {
         if (nx < 0 || ny < 0 || nx >= W || ny >= H || kind[((ny / cell) | 0) * w + ((nx / cell) | 0)] || Math.random() < 0.003) spawn(q)
         else { PX[q] = nx; PY[q] = ny }
       }
-      batches[0].stroke(trails.ctx, `rgba(${COLORS[0]},.55)`, 1.1)
-      batches[1].stroke(trails.ctx, `rgba(${COLORS[1]},.55)`, 1.1)
-      batches[2].stroke(trails.ctx, `rgba(${COLORS[2]},.32)`, 1.1)
+      for (let b = 0; b < 3; b++) batches[b].stroke(trails.ctx, `rgba(${pal.tracers[b]},${pal.tracerAlpha[b]})`, 1.1)
     }
 
     function draw() {
@@ -126,7 +126,7 @@ export default function CavityFigure({ n, caption }) {
     function drawField(f) {
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
       const gap = Math.max(28, H / 8), top = gap * 0.7, bottom = H - 34
-      ctx.strokeStyle = ctx.fillStyle = `rgba(15,124,150,${(0.5 * f).toFixed(3)})`
+      ctx.strokeStyle = ctx.fillStyle = `rgba(${pal.field},${(0.5 * f).toFixed(3)})`
       ctx.lineWidth = 1
       ctx.beginPath()
       for (let y = top; y < bottom; y += gap) {
@@ -162,7 +162,16 @@ export default function CavityFigure({ n, caption }) {
       return true
     }
 
-    const api = { resize, tick, margin: '200px 0px', refresh() { if (still) pending = 500 } }
+    // day ↔ night: repaint the walls; the threads already drawn fade out in their old colours.
+    // A still frame (reduced motion) is computed again in the new colours.
+    const offTheme = onTheme(() => {
+      pal = palette(); lut = buildDivergingLut(pal)
+      if (!sim) return
+      paintWalls()
+      if (still) { trails.clear(); pending = 500; api.wake?.() } else draw()
+    })
+
+    const api = { resize, tick, margin: '200px 0px', refresh() { if (still) pending = 500 }, dispose: offTheme }
     state.current.api = api
     return api
   }, [])

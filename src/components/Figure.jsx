@@ -1,3 +1,5 @@
+import { Rich } from './Section.jsx'
+
 // A figure as a paper sets one: the picture in a frame with crop marks, then a numbered caption.
 // `live` adds a small "computed live" tag; `controls` sit on the same line, under the frame.
 export default function Figure({ n, live, caption, controls, className = '', children }) {
@@ -10,7 +12,7 @@ export default function Figure({ n, live, caption, controls, className = '', chi
           {controls}
         </div>
       )}
-      <figcaption><b>Fig. {n}</b>{caption}</figcaption>
+      <figcaption><b>Fig. {n}</b><span><Rich text={caption} /></span></figcaption>
     </figure>
   )
 }
